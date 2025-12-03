@@ -1,5 +1,5 @@
 # Financial Document Analyzer
-
+![Demo Video](demo.gif)
 ## Project Overview
 A comprehensive financial document analysis system that processes corporate reports, financial statements, and investment documents using advanced AI-powered analysis. Built with FastAPI backend and Next.js frontend.
 
